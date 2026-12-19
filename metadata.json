@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Conduit",
+  "description": "A multi-threaded download manager engine with persistent pause and resume, HLS stream support, batch link import, bandwidth throttling, and SHA-256 verification.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
